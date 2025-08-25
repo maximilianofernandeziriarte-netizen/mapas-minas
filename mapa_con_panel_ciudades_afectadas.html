@@ -1,0 +1,3535 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_01156cfe014a642905179add4938c02f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-dvf/0.3.0/leaflet-dvf.markers.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_01156cfe014a642905179add4938c02f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_01156cfe014a642905179add4938c02f = L.map(
+                "map_01156cfe014a642905179add4938c02f",
+                {
+                    center: [-33.4489, -70.6693],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "maxBounds": [
+[
+-90,
+-180,
+],
+[
+90,
+180,
+],
+],
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+  "maxBounds": [
+[
+-56.0,
+-75.0,
+],
+[
+-17.5,
+-66.0,
+],
+],
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_74ea2278907b28afeb1ca6b68ec2364d = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 6,
+  "maxZoom": 12,
+  "maxNativeZoom": 12,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_74ea2278907b28afeb1ca6b68ec2364d.addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            map_01156cfe014a642905179add4938c02f.fitBounds(
+                [[-56.0, -75.0], [-17.5, -66.0]],
+                {}
+            );
+        
+    
+            var marker_051fca45b26148e9a31a90570700495a = L.marker(
+                [-23.65, -70.4],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_6c94e5ec5eb7549dbe74fd00f1792f85 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_76da6c9ca2e01aff7d7f5997fd70685b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_52a775ae53a8ff8dde9f4a2bf6443ecc = $(`<div id="html_52a775ae53a8ff8dde9f4a2bf6443ecc" style="width: 100.0%; height: 100.0%;">Antofagasta - Viento: 192°</div>`)[0];
+                popup_76da6c9ca2e01aff7d7f5997fd70685b.setContent(html_52a775ae53a8ff8dde9f4a2bf6443ecc);
+            
+        
+
+        marker_051fca45b26148e9a31a90570700495a.bindPopup(popup_76da6c9ca2e01aff7d7f5997fd70685b)
+        ;
+
+        
+    
+    
+                marker_051fca45b26148e9a31a90570700495a.setIcon(icon_6c94e5ec5eb7549dbe74fd00f1792f85);
+            
+    
+            var marker_376dd972864895ba1e1a9d91a19ff1a6 = L.marker(
+                [-23.63, -70.4],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var icon_206ac3516a5e04446f41a57e2747a976 = L.icon({
+  "iconUrl": "https://www3.gobiernodecanarias.org/medusa/mediateca/ecoescuela/wp-content/uploads/sites/2/2013/11/11-Senal-de-peligro-indeterminado.png",
+  "iconSize": [30, 30],
+});
+        
+    
+                marker_376dd972864895ba1e1a9d91a19ff1a6.setIcon(icon_206ac3516a5e04446f41a57e2747a976);
+            
+    
+            var marker_54ea661a4075ee62eae797438e007092 = L.marker(
+                [-19.4667, -69.7833],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_d96187717e6ec536593ad0dbcebe7dbc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1f7041e5ab3fbdb25b819af96948c71d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0cf9bf05c4aefc1bd44c80b4d73f5195 = $(`<div id="html_0cf9bf05c4aefc1bd44c80b4d73f5195" style="width: 100.0%; height: 100.0%;">Huatacondo - Viento: 240°</div>`)[0];
+                popup_1f7041e5ab3fbdb25b819af96948c71d.setContent(html_0cf9bf05c4aefc1bd44c80b4d73f5195);
+            
+        
+
+        marker_54ea661a4075ee62eae797438e007092.bindPopup(popup_1f7041e5ab3fbdb25b819af96948c71d)
+        ;
+
+        
+    
+    
+                marker_54ea661a4075ee62eae797438e007092.setIcon(icon_d96187717e6ec536593ad0dbcebe7dbc);
+            
+    
+            var marker_d36cb17dc5092005b9b1398d7fdb0037 = L.marker(
+                [-19.4467, -69.7833],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var icon_e42fa746e6684ceac534d1a0713314be = L.icon({
+  "iconUrl": "https://cdn-icons-png.flaticon.com/512/10995/10995772.png",
+  "iconSize": [30, 30],
+});
+        
+    
+                marker_d36cb17dc5092005b9b1398d7fdb0037.setIcon(icon_e42fa746e6684ceac534d1a0713314be);
+            
+    
+            var marker_0a01b3ad971b17093b7ef8f9ea06958d = L.marker(
+                [-34.17, -70.74],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_550f3ddd9985401af178f5e6456f2e57 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cb799f7ceec6c2451227eacf90b3f6c3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_962ce1bd32af4775724106b3668d15db = $(`<div id="html_962ce1bd32af4775724106b3668d15db" style="width: 100.0%; height: 100.0%;">Rancagua - Viento: 217°</div>`)[0];
+                popup_cb799f7ceec6c2451227eacf90b3f6c3.setContent(html_962ce1bd32af4775724106b3668d15db);
+            
+        
+
+        marker_0a01b3ad971b17093b7ef8f9ea06958d.bindPopup(popup_cb799f7ceec6c2451227eacf90b3f6c3)
+        ;
+
+        
+    
+    
+                marker_0a01b3ad971b17093b7ef8f9ea06958d.setIcon(icon_550f3ddd9985401af178f5e6456f2e57);
+            
+    
+            var marker_3b180e77d8b3da6542641f659699614a = L.marker(
+                [-34.15, -70.74],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var icon_98f55fa550239876848cfddb79feb498 = L.icon({
+  "iconUrl": "https://marketplace.canva.com/LWdKk/MAErOkLWdKk/1/tl/canva-red-danger-sign-MAErOkLWdKk.png",
+  "iconSize": [30, 30],
+});
+        
+    
+                marker_3b180e77d8b3da6542641f659699614a.setIcon(icon_98f55fa550239876848cfddb79feb498);
+            
+    
+            var marker_2977fd4db00afdbd15f666a0322a0db0 = L.marker(
+                [-22.46, -68.93],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_0a5f8373006e329e6955b815d626ace4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d79a97feb6b4d9c3305ae88d2745db5b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3cda9201499318d7fcb14ba5fc45dd96 = $(`<div id="html_3cda9201499318d7fcb14ba5fc45dd96" style="width: 100.0%; height: 100.0%;">Calama - Viento: 84°</div>`)[0];
+                popup_d79a97feb6b4d9c3305ae88d2745db5b.setContent(html_3cda9201499318d7fcb14ba5fc45dd96);
+            
+        
+
+        marker_2977fd4db00afdbd15f666a0322a0db0.bindPopup(popup_d79a97feb6b4d9c3305ae88d2745db5b)
+        ;
+
+        
+    
+    
+                marker_2977fd4db00afdbd15f666a0322a0db0.setIcon(icon_0a5f8373006e329e6955b815d626ace4);
+            
+    
+            var marker_463d3d2655ea7af40c8cb5f863d603d3 = L.marker(
+                [-22.44, -68.93],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var icon_baf5adf7397b60fa490ce9dfb5bf594f = L.icon({
+  "iconUrl": "https://www3.gobiernodecanarias.org/medusa/mediateca/ecoescuela/wp-content/uploads/sites/2/2013/11/11-Senal-de-peligro-indeterminado.png",
+  "iconSize": [30, 30],
+});
+        
+    
+                marker_463d3d2655ea7af40c8cb5f863d603d3.setIcon(icon_baf5adf7397b60fa490ce9dfb5bf594f);
+            
+    
+            var marker_86384a05a898c2c72f6b2e3f7c25058f = L.marker(
+                [-26.5917, -69.0489],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_9005e182b678eb15475865b054d5bcf0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_befb4ba4a03ac719223503b96e2da82a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_47f25ad92c37130d6f6e10728df62c5e = $(`<div id="html_47f25ad92c37130d6f6e10728df62c5e" style="width: 100.0%; height: 100.0%;">El Salvador - Viento: 182°</div>`)[0];
+                popup_befb4ba4a03ac719223503b96e2da82a.setContent(html_47f25ad92c37130d6f6e10728df62c5e);
+            
+        
+
+        marker_86384a05a898c2c72f6b2e3f7c25058f.bindPopup(popup_befb4ba4a03ac719223503b96e2da82a)
+        ;
+
+        
+    
+    
+                marker_86384a05a898c2c72f6b2e3f7c25058f.setIcon(icon_9005e182b678eb15475865b054d5bcf0);
+            
+    
+            var marker_3090140aee1ba7de2efa985ba4a2007d = L.marker(
+                [-26.5717, -69.0489],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var icon_014104f0730f63e27d4adbb933ebb177 = L.icon({
+  "iconUrl": "https://www3.gobiernodecanarias.org/medusa/mediateca/ecoescuela/wp-content/uploads/sites/2/2013/11/11-Senal-de-peligro-indeterminado.png",
+  "iconSize": [30, 30],
+});
+        
+    
+                marker_3090140aee1ba7de2efa985ba4a2007d.setIcon(icon_014104f0730f63e27d4adbb933ebb177);
+            
+    
+            var marker_85618800edac91cdd3bfb7d4bb3803e5 = L.marker(
+                [-32.8333, -70.6],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_7e2e0a86199e7728761d99eca80bdb70 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_87d21a6e263a5aad3096e1eb7cd6c774 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ab7e8c19aa7462aea61e60a51146c5f6 = $(`<div id="html_ab7e8c19aa7462aea61e60a51146c5f6" style="width: 100.0%; height: 100.0%;">Los Andes - Viento: 58°</div>`)[0];
+                popup_87d21a6e263a5aad3096e1eb7cd6c774.setContent(html_ab7e8c19aa7462aea61e60a51146c5f6);
+            
+        
+
+        marker_85618800edac91cdd3bfb7d4bb3803e5.bindPopup(popup_87d21a6e263a5aad3096e1eb7cd6c774)
+        ;
+
+        
+    
+    
+                marker_85618800edac91cdd3bfb7d4bb3803e5.setIcon(icon_7e2e0a86199e7728761d99eca80bdb70);
+            
+    
+            var marker_c3d7110986ca47e8bc46f72b2fc49d51 = L.marker(
+                [-32.8133, -70.6],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var icon_4ec1be8e2334eab810c91b5364b93014 = L.icon({
+  "iconUrl": "https://www3.gobiernodecanarias.org/medusa/mediateca/ecoescuela/wp-content/uploads/sites/2/2013/11/11-Senal-de-peligro-indeterminado.png",
+  "iconSize": [30, 30],
+});
+        
+    
+                marker_c3d7110986ca47e8bc46f72b2fc49d51.setIcon(icon_4ec1be8e2334eab810c91b5364b93014);
+            
+    
+            var marker_e94f682430f80c71c4b080993e5929ea = L.marker(
+                [-29.9045, -71.2489],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_79fdc28fce4f5f30795c82230c368ea2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b6cbb958067d59ba694687bd59f3b39c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7b60966ac672c31e9e52ad6c9a733a98 = $(`<div id="html_7b60966ac672c31e9e52ad6c9a733a98" style="width: 100.0%; height: 100.0%;">La Serena - Viento: 270°</div>`)[0];
+                popup_b6cbb958067d59ba694687bd59f3b39c.setContent(html_7b60966ac672c31e9e52ad6c9a733a98);
+            
+        
+
+        marker_e94f682430f80c71c4b080993e5929ea.bindPopup(popup_b6cbb958067d59ba694687bd59f3b39c)
+        ;
+
+        
+    
+    
+                marker_e94f682430f80c71c4b080993e5929ea.setIcon(icon_79fdc28fce4f5f30795c82230c368ea2);
+            
+    
+            var marker_5792cfd0fc2c8c37315476eff63863a2 = L.marker(
+                [-29.8845, -71.2489],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var icon_08a16021407c064257bc800fc7f8085a = L.icon({
+  "iconUrl": "https://www3.gobiernodecanarias.org/medusa/mediateca/ecoescuela/wp-content/uploads/sites/2/2013/11/11-Senal-de-peligro-indeterminado.png",
+  "iconSize": [30, 30],
+});
+        
+    
+                marker_5792cfd0fc2c8c37315476eff63863a2.setIcon(icon_08a16021407c064257bc800fc7f8085a);
+            
+    
+            var marker_7624922022bae122e304fe8eebb139ab = L.marker(
+                [-27.3668, -70.3322],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_9c0a53908e88f87d18ba68848862de0a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d364816339889e4c6793791b84dbb152 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5d2dfdd046a4b0b2b17483df0557baf9 = $(`<div id="html_5d2dfdd046a4b0b2b17483df0557baf9" style="width: 100.0%; height: 100.0%;">Copiapó - Viento: 243°</div>`)[0];
+                popup_d364816339889e4c6793791b84dbb152.setContent(html_5d2dfdd046a4b0b2b17483df0557baf9);
+            
+        
+
+        marker_7624922022bae122e304fe8eebb139ab.bindPopup(popup_d364816339889e4c6793791b84dbb152)
+        ;
+
+        
+    
+    
+                marker_7624922022bae122e304fe8eebb139ab.setIcon(icon_9c0a53908e88f87d18ba68848862de0a);
+            
+    
+            var marker_ce30886e0c8900a5216d5f9e79fdacaf = L.marker(
+                [-27.3468, -70.3322],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var icon_942e802da74329889630c872b6f5a675 = L.icon({
+  "iconUrl": "https://cdn-icons-png.flaticon.com/512/10995/10995772.png",
+  "iconSize": [30, 30],
+});
+        
+    
+                marker_ce30886e0c8900a5216d5f9e79fdacaf.setIcon(icon_942e802da74329889630c872b6f5a675);
+            
+    
+            var marker_d4a4cc5163c2b032639a291892825f01 = L.marker(
+                [-28.572, -70.751],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_a77fb97bbde8694f97b1990d011d87d7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4d125ad7613637e2bdac2488281b145c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7e5ea0040430556958ed14233c1b6d3a = $(`<div id="html_7e5ea0040430556958ed14233c1b6d3a" style="width: 100.0%; height: 100.0%;">Vallenar - Viento: 79°</div>`)[0];
+                popup_4d125ad7613637e2bdac2488281b145c.setContent(html_7e5ea0040430556958ed14233c1b6d3a);
+            
+        
+
+        marker_d4a4cc5163c2b032639a291892825f01.bindPopup(popup_4d125ad7613637e2bdac2488281b145c)
+        ;
+
+        
+    
+    
+                marker_d4a4cc5163c2b032639a291892825f01.setIcon(icon_a77fb97bbde8694f97b1990d011d87d7);
+            
+    
+            var marker_7492a48a1d89777f34c4e9cae929cf39 = L.marker(
+                [-28.552, -70.751],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var icon_2d562b1a6a7649b1fe7074e0d1c422f1 = L.icon({
+  "iconUrl": "https://www3.gobiernodecanarias.org/medusa/mediateca/ecoescuela/wp-content/uploads/sites/2/2013/11/11-Senal-de-peligro-indeterminado.png",
+  "iconSize": [30, 30],
+});
+        
+    
+                marker_7492a48a1d89777f34c4e9cae929cf39.setIcon(icon_2d562b1a6a7649b1fe7074e0d1c422f1);
+            
+    
+            var marker_15bdb352b5dcf2ee782923d48aad33e8 = L.marker(
+                [-31.7867, -70.96],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_f4e9a611b920202e8ff696fbc37cfe9f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f4b0e59bee0c7119bf9c2e90130976df = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e17913121a65df7554200ae4f8bdb2d9 = $(`<div id="html_e17913121a65df7554200ae4f8bdb2d9" style="width: 100.0%; height: 100.0%;">Salamanca - Viento: 117°</div>`)[0];
+                popup_f4b0e59bee0c7119bf9c2e90130976df.setContent(html_e17913121a65df7554200ae4f8bdb2d9);
+            
+        
+
+        marker_15bdb352b5dcf2ee782923d48aad33e8.bindPopup(popup_f4b0e59bee0c7119bf9c2e90130976df)
+        ;
+
+        
+    
+    
+                marker_15bdb352b5dcf2ee782923d48aad33e8.setIcon(icon_f4e9a611b920202e8ff696fbc37cfe9f);
+            
+    
+            var marker_6a39c4b236afdb4c01039ddab2121bd4 = L.marker(
+                [-31.7667, -70.96],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var icon_c8a13b0f62661f40fbeb61c5bc65b401 = L.icon({
+  "iconUrl": "https://www3.gobiernodecanarias.org/medusa/mediateca/ecoescuela/wp-content/uploads/sites/2/2013/11/11-Senal-de-peligro-indeterminado.png",
+  "iconSize": [30, 30],
+});
+        
+    
+                marker_6a39c4b236afdb4c01039ddab2121bd4.setIcon(icon_c8a13b0f62661f40fbeb61c5bc65b401);
+            
+    
+            var marker_8f97064c285fff1937cb931c8c77321e = L.marker(
+                [-21.57, -68.56],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_2d7f5747276ead99d9a276e2b8606cb7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_478796c1f51bd9fd7e8255b9203b4199 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c9f83e41c5772b9e4e4b3eb8c95a11f9 = $(`<div id="html_c9f83e41c5772b9e4e4b3eb8c95a11f9" style="width: 100.0%; height: 100.0%;">Sierra Gorda - Viento: 347°</div>`)[0];
+                popup_478796c1f51bd9fd7e8255b9203b4199.setContent(html_c9f83e41c5772b9e4e4b3eb8c95a11f9);
+            
+        
+
+        marker_8f97064c285fff1937cb931c8c77321e.bindPopup(popup_478796c1f51bd9fd7e8255b9203b4199)
+        ;
+
+        
+    
+    
+                marker_8f97064c285fff1937cb931c8c77321e.setIcon(icon_2d7f5747276ead99d9a276e2b8606cb7);
+            
+    
+            var marker_e05e95b191d10d08c5560230707bf5e2 = L.marker(
+                [-21.55, -68.56],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var icon_056f70e66339c3ca2c07d23a37b66e5b = L.icon({
+  "iconUrl": "https://www3.gobiernodecanarias.org/medusa/mediateca/ecoescuela/wp-content/uploads/sites/2/2013/11/11-Senal-de-peligro-indeterminado.png",
+  "iconSize": [30, 30],
+});
+        
+    
+                marker_e05e95b191d10d08c5560230707bf5e2.setIcon(icon_056f70e66339c3ca2c07d23a37b66e5b);
+            
+    
+            var marker_3c0d208b7dd104b92015d9315617b488 = L.marker(
+                [-23.1167, -70.45],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_b93a126942e3da033c01317441687859 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cce4c04f60ee9bb0c02cc5617b02e083 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6237fa2f6c9d34f8197cbfa376dca18f = $(`<div id="html_6237fa2f6c9d34f8197cbfa376dca18f" style="width: 100.0%; height: 100.0%;">Mejillones - Viento: 201°</div>`)[0];
+                popup_cce4c04f60ee9bb0c02cc5617b02e083.setContent(html_6237fa2f6c9d34f8197cbfa376dca18f);
+            
+        
+
+        marker_3c0d208b7dd104b92015d9315617b488.bindPopup(popup_cce4c04f60ee9bb0c02cc5617b02e083)
+        ;
+
+        
+    
+    
+                marker_3c0d208b7dd104b92015d9315617b488.setIcon(icon_b93a126942e3da033c01317441687859);
+            
+    
+            var marker_31271ee11c50d0e67e34204b3e5dfee9 = L.marker(
+                [-23.096700000000002, -70.45],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var icon_a59604216d4e2e52a1d3da73fe095af5 = L.icon({
+  "iconUrl": "https://www3.gobiernodecanarias.org/medusa/mediateca/ecoescuela/wp-content/uploads/sites/2/2013/11/11-Senal-de-peligro-indeterminado.png",
+  "iconSize": [30, 30],
+});
+        
+    
+                marker_31271ee11c50d0e67e34204b3e5dfee9.setIcon(icon_a59604216d4e2e52a1d3da73fe095af5);
+            
+    
+            var marker_bef579a565d202ad44bcbc54104d7aff = L.marker(
+                [-20.2306, -70.139],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_fce7b4227647021b45bd219e4e2100ff = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_243700f908e395f933735a0e18f699c5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5078bbbd7cd586833844c9802c71999c = $(`<div id="html_5078bbbd7cd586833844c9802c71999c" style="width: 100.0%; height: 100.0%;">Iquique - Viento: 243°</div>`)[0];
+                popup_243700f908e395f933735a0e18f699c5.setContent(html_5078bbbd7cd586833844c9802c71999c);
+            
+        
+
+        marker_bef579a565d202ad44bcbc54104d7aff.bindPopup(popup_243700f908e395f933735a0e18f699c5)
+        ;
+
+        
+    
+    
+                marker_bef579a565d202ad44bcbc54104d7aff.setIcon(icon_fce7b4227647021b45bd219e4e2100ff);
+            
+    
+            var marker_b7e700df9268786f58dcd83d130fce6f = L.marker(
+                [-20.2106, -70.139],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var icon_add73192ed60abe8671da314fb68729f = L.icon({
+  "iconUrl": "https://cdn-icons-png.flaticon.com/512/10995/10995772.png",
+  "iconSize": [30, 30],
+});
+        
+    
+                marker_b7e700df9268786f58dcd83d130fce6f.setIcon(icon_add73192ed60abe8671da314fb68729f);
+            
+    
+            var marker_bea5b92864e42f22e0f536cacf9b8105 = L.marker(
+                [-30.645, -71.287],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_3d4c61aa0e13b568aa4787c815170dbb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3f482d4b90548b3cb3795876412e5ad0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_66154f1f8bc4383237cf71aaf4869be4 = $(`<div id="html_66154f1f8bc4383237cf71aaf4869be4" style="width: 100.0%; height: 100.0%;">Andacollo - Viento: 180°</div>`)[0];
+                popup_3f482d4b90548b3cb3795876412e5ad0.setContent(html_66154f1f8bc4383237cf71aaf4869be4);
+            
+        
+
+        marker_bea5b92864e42f22e0f536cacf9b8105.bindPopup(popup_3f482d4b90548b3cb3795876412e5ad0)
+        ;
+
+        
+    
+    
+                marker_bea5b92864e42f22e0f536cacf9b8105.setIcon(icon_3d4c61aa0e13b568aa4787c815170dbb);
+            
+    
+            var marker_3bab648eb45b675d2a9adc999787655f = L.marker(
+                [-30.625, -71.287],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var icon_300aefb65522e9353820c3e246ccdb95 = L.icon({
+  "iconUrl": "https://www3.gobiernodecanarias.org/medusa/mediateca/ecoescuela/wp-content/uploads/sites/2/2013/11/11-Senal-de-peligro-indeterminado.png",
+  "iconSize": [30, 30],
+});
+        
+    
+                marker_3bab648eb45b675d2a9adc999787655f.setIcon(icon_300aefb65522e9353820c3e246ccdb95);
+            
+    
+            var marker_00b18fd7f962de1f545ea74c97581c86 = L.marker(
+                [-27.3662, -70.0204],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_b74dfa3aa79a43e19bb699d0587fba5b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_af345bd165d4f66038949e7017634e88 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cfa6745837180dd32d4201b3cf09c510 = $(`<div id="html_cfa6745837180dd32d4201b3cf09c510" style="width: 100.0%; height: 100.0%;">Tierra Amarilla - Viento: 225°</div>`)[0];
+                popup_af345bd165d4f66038949e7017634e88.setContent(html_cfa6745837180dd32d4201b3cf09c510);
+            
+        
+
+        marker_00b18fd7f962de1f545ea74c97581c86.bindPopup(popup_af345bd165d4f66038949e7017634e88)
+        ;
+
+        
+    
+    
+                marker_00b18fd7f962de1f545ea74c97581c86.setIcon(icon_b74dfa3aa79a43e19bb699d0587fba5b);
+            
+    
+            var marker_d572afd331a678eb2d7c213ec3dcea36 = L.marker(
+                [-27.3462, -70.0204],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var icon_1749692e88c65d932602005490d92171 = L.icon({
+  "iconUrl": "https://www3.gobiernodecanarias.org/medusa/mediateca/ecoescuela/wp-content/uploads/sites/2/2013/11/11-Senal-de-peligro-indeterminado.png",
+  "iconSize": [30, 30],
+});
+        
+    
+                marker_d572afd331a678eb2d7c213ec3dcea36.setIcon(icon_1749692e88c65d932602005490d92171);
+            
+    
+            var marker_cd4f6fd04e9dcf3425cb388d0c3599fe = L.marker(
+                [-26.0758, -70.6149],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_f37e11f88265cc4316e7ca34588ec703 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_94edd0677a81d85a633e101337f62c19 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5b2be439a76aa578a5a6547f89f47802 = $(`<div id="html_5b2be439a76aa578a5a6547f89f47802" style="width: 100.0%; height: 100.0%;">Chañaral - Viento: 267°</div>`)[0];
+                popup_94edd0677a81d85a633e101337f62c19.setContent(html_5b2be439a76aa578a5a6547f89f47802);
+            
+        
+
+        marker_cd4f6fd04e9dcf3425cb388d0c3599fe.bindPopup(popup_94edd0677a81d85a633e101337f62c19)
+        ;
+
+        
+    
+    
+                marker_cd4f6fd04e9dcf3425cb388d0c3599fe.setIcon(icon_f37e11f88265cc4316e7ca34588ec703);
+            
+    
+            var marker_8a065189be0aaaa257e0c9e9bb58b81b = L.marker(
+                [-26.0558, -70.6149],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var icon_09e4531b674423ebe1a6332724b7160d = L.icon({
+  "iconUrl": "https://www3.gobiernodecanarias.org/medusa/mediateca/ecoescuela/wp-content/uploads/sites/2/2013/11/11-Senal-de-peligro-indeterminado.png",
+  "iconSize": [30, 30],
+});
+        
+    
+                marker_8a065189be0aaaa257e0c9e9bb58b81b.setIcon(icon_09e4531b674423ebe1a6332724b7160d);
+            
+    
+            var marker_77dd3c445aa790b56ec2740438c0f57a = L.marker(
+                [-23.0315, -68.1711],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_798cd84f8943d16e746e89b214dc2171 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6376c551d5c4e983edefbde7afe594fb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e0da73ef47d35d698d3b53e8516ab044 = $(`<div id="html_e0da73ef47d35d698d3b53e8516ab044" style="width: 100.0%; height: 100.0%;">Mina: Escondida - Viento: 174°</div>`)[0];
+                popup_6376c551d5c4e983edefbde7afe594fb.setContent(html_e0da73ef47d35d698d3b53e8516ab044);
+            
+        
+
+        marker_77dd3c445aa790b56ec2740438c0f57a.bindPopup(popup_6376c551d5c4e983edefbde7afe594fb)
+        ;
+
+        
+    
+    
+                marker_77dd3c445aa790b56ec2740438c0f57a.setIcon(icon_798cd84f8943d16e746e89b214dc2171);
+            
+    
+            var circle_marker_41cbd7cff687610af340204c745d532f = L.circleMarker(
+                [-23.0315, -68.1711],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_ee876840737a8585ec9188dd0fdd31e5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ace4b3f5b199cf5ee4ceed94250c7357 = $(`<div id="html_ace4b3f5b199cf5ee4ceed94250c7357" style="width: 100.0%; height: 100.0%;">Escondida PM2.5: 22</div>`)[0];
+                popup_ee876840737a8585ec9188dd0fdd31e5.setContent(html_ace4b3f5b199cf5ee4ceed94250c7357);
+            
+        
+
+        circle_marker_41cbd7cff687610af340204c745d532f.bindPopup(popup_ee876840737a8585ec9188dd0fdd31e5)
+        ;
+
+        
+    
+    
+            var marker_895b05dae37c9149372c29030f1dbdf4 = L.marker(
+                [-19.6644, -69.8742],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_baf287680c2ea3ed18d572b088567565 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fa19dd0938242c4d0c9f9225ba1bc0bc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a06cdec1d91a00c54c7ddcb6907a672e = $(`<div id="html_a06cdec1d91a00c54c7ddcb6907a672e" style="width: 100.0%; height: 100.0%;">Mina: Collahuasi - Viento: 249°</div>`)[0];
+                popup_fa19dd0938242c4d0c9f9225ba1bc0bc.setContent(html_a06cdec1d91a00c54c7ddcb6907a672e);
+            
+        
+
+        marker_895b05dae37c9149372c29030f1dbdf4.bindPopup(popup_fa19dd0938242c4d0c9f9225ba1bc0bc)
+        ;
+
+        
+    
+    
+                marker_895b05dae37c9149372c29030f1dbdf4.setIcon(icon_baf287680c2ea3ed18d572b088567565);
+            
+    
+            var circle_marker_bdcc6bd900f230c9092a342633ab4340 = L.circleMarker(
+                [-19.6644, -69.8742],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_277f69bf5fdd4eb8cacdf7901f22ccf2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cda06bd38f1b685f2fb59a201bbd928a = $(`<div id="html_cda06bd38f1b685f2fb59a201bbd928a" style="width: 100.0%; height: 100.0%;">Collahuasi PM2.5: 30</div>`)[0];
+                popup_277f69bf5fdd4eb8cacdf7901f22ccf2.setContent(html_cda06bd38f1b685f2fb59a201bbd928a);
+            
+        
+
+        circle_marker_bdcc6bd900f230c9092a342633ab4340.bindPopup(popup_277f69bf5fdd4eb8cacdf7901f22ccf2)
+        ;
+
+        
+    
+    
+            var marker_7adde76599adb455bc7b475e42ce9979 = L.marker(
+                [-34.128, -70.7627],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_ad8776773938e9c7d25154b1babe7e9f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b8469ca02cdb779a7b1850f4c9f189dd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6fac7da7527f116aa70ddce7ba2ba564 = $(`<div id="html_6fac7da7527f116aa70ddce7ba2ba564" style="width: 100.0%; height: 100.0%;">Mina: El Teniente - Viento: 217°</div>`)[0];
+                popup_b8469ca02cdb779a7b1850f4c9f189dd.setContent(html_6fac7da7527f116aa70ddce7ba2ba564);
+            
+        
+
+        marker_7adde76599adb455bc7b475e42ce9979.bindPopup(popup_b8469ca02cdb779a7b1850f4c9f189dd)
+        ;
+
+        
+    
+    
+                marker_7adde76599adb455bc7b475e42ce9979.setIcon(icon_ad8776773938e9c7d25154b1babe7e9f);
+            
+    
+            var circle_marker_c40bd735294f043e8d5ec9c55684ff40 = L.circleMarker(
+                [-34.128, -70.7627],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_43a5f094bfecb35ac425964028b506e4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a219dfd81188507340c2517bff4f952c = $(`<div id="html_a219dfd81188507340c2517bff4f952c" style="width: 100.0%; height: 100.0%;">El Teniente PM2.5: 40</div>`)[0];
+                popup_43a5f094bfecb35ac425964028b506e4.setContent(html_a219dfd81188507340c2517bff4f952c);
+            
+        
+
+        circle_marker_c40bd735294f043e8d5ec9c55684ff40.bindPopup(popup_43a5f094bfecb35ac425964028b506e4)
+        ;
+
+        
+    
+    
+            var marker_34305068aeef8ad1d9c4682968c8d6aa = L.marker(
+                [-22.3533, -68.8967],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_761e7b09bbd0f3e77fb7bcbc74e8b00d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3a7836a891be5ff29a04a953bc8c15b9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_07824da3659923c46212f600a9904780 = $(`<div id="html_07824da3659923c46212f600a9904780" style="width: 100.0%; height: 100.0%;">Mina: Chuquicamata - Viento: 79°</div>`)[0];
+                popup_3a7836a891be5ff29a04a953bc8c15b9.setContent(html_07824da3659923c46212f600a9904780);
+            
+        
+
+        marker_34305068aeef8ad1d9c4682968c8d6aa.bindPopup(popup_3a7836a891be5ff29a04a953bc8c15b9)
+        ;
+
+        
+    
+    
+                marker_34305068aeef8ad1d9c4682968c8d6aa.setIcon(icon_761e7b09bbd0f3e77fb7bcbc74e8b00d);
+            
+    
+            var circle_marker_f293f815862dec746b5d9db29ebad331 = L.circleMarker(
+                [-22.3533, -68.8967],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_e440496356cc559156193a38fd518f06 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c4e0ca5f8cdce4c1f868774035f031d1 = $(`<div id="html_c4e0ca5f8cdce4c1f868774035f031d1" style="width: 100.0%; height: 100.0%;">Chuquicamata PM2.5: 30</div>`)[0];
+                popup_e440496356cc559156193a38fd518f06.setContent(html_c4e0ca5f8cdce4c1f868774035f031d1);
+            
+        
+
+        circle_marker_f293f815862dec746b5d9db29ebad331.bindPopup(popup_e440496356cc559156193a38fd518f06)
+        ;
+
+        
+    
+    
+            var marker_881adc8c1a1eda4118b4ab9c68735a15 = L.marker(
+                [-22.2672, -68.9608],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_a7a7f2831018d99d150df2d8f911e6aa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8cc9a08c30648ebee03f1f2d742f8d14 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_74bfdbb2abf6682d9609dac3320feeb8 = $(`<div id="html_74bfdbb2abf6682d9609dac3320feeb8" style="width: 100.0%; height: 100.0%;">Mina: Radomiro Tomic - Viento: 28°</div>`)[0];
+                popup_8cc9a08c30648ebee03f1f2d742f8d14.setContent(html_74bfdbb2abf6682d9609dac3320feeb8);
+            
+        
+
+        marker_881adc8c1a1eda4118b4ab9c68735a15.bindPopup(popup_8cc9a08c30648ebee03f1f2d742f8d14)
+        ;
+
+        
+    
+    
+                marker_881adc8c1a1eda4118b4ab9c68735a15.setIcon(icon_a7a7f2831018d99d150df2d8f911e6aa);
+            
+    
+            var circle_marker_9bd4cdc8b7f0e593230ca3e57f59afa9 = L.circleMarker(
+                [-22.2672, -68.9608],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_8bb68cd8eb1d028028130d80ba8551d8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_91e5a2b158493de71b957b96a0180de7 = $(`<div id="html_91e5a2b158493de71b957b96a0180de7" style="width: 100.0%; height: 100.0%;">Radomiro Tomic PM2.5: 25</div>`)[0];
+                popup_8bb68cd8eb1d028028130d80ba8551d8.setContent(html_91e5a2b158493de71b957b96a0180de7);
+            
+        
+
+        circle_marker_9bd4cdc8b7f0e593230ca3e57f59afa9.bindPopup(popup_8bb68cd8eb1d028028130d80ba8551d8)
+        ;
+
+        
+    
+    
+            var marker_39108c90993c9c449fe4ac0c3d049355 = L.marker(
+                [-22.2201, -68.8891],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_9ab1d5e713f7f8cd62db448452e1716c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_40502a9c7e610cc0839d0e66182c0d4a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_756ed31e82a0373b473cb558f64f60d8 = $(`<div id="html_756ed31e82a0373b473cb558f64f60d8" style="width: 100.0%; height: 100.0%;">Mina: Ministro Hales - Viento: 60°</div>`)[0];
+                popup_40502a9c7e610cc0839d0e66182c0d4a.setContent(html_756ed31e82a0373b473cb558f64f60d8);
+            
+        
+
+        marker_39108c90993c9c449fe4ac0c3d049355.bindPopup(popup_40502a9c7e610cc0839d0e66182c0d4a)
+        ;
+
+        
+    
+    
+                marker_39108c90993c9c449fe4ac0c3d049355.setIcon(icon_9ab1d5e713f7f8cd62db448452e1716c);
+            
+    
+            var circle_marker_359886f974c82aa6ec8cd01429eb7be2 = L.circleMarker(
+                [-22.2201, -68.8891],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_6a556f05ea803616a072f905d697502e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f2bca8f7c69d03305d13150172baa962 = $(`<div id="html_f2bca8f7c69d03305d13150172baa962" style="width: 100.0%; height: 100.0%;">Ministro Hales PM2.5: 18</div>`)[0];
+                popup_6a556f05ea803616a072f905d697502e.setContent(html_f2bca8f7c69d03305d13150172baa962);
+            
+        
+
+        circle_marker_359886f974c82aa6ec8cd01429eb7be2.bindPopup(popup_6a556f05ea803616a072f905d697502e)
+        ;
+
+        
+    
+    
+            var marker_d55a7c08b2d55a512d5f92b93817efab = L.marker(
+                [-22.5061, -69.0083],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_50a718ed1efb13c5de884407d62815bf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e1a37a2c6e163f6ee078266914dd9c93 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_278afc99a61a83309da2cda0406d8a11 = $(`<div id="html_278afc99a61a83309da2cda0406d8a11" style="width: 100.0%; height: 100.0%;">Mina: Gabriela Mistral - Viento: 86°</div>`)[0];
+                popup_e1a37a2c6e163f6ee078266914dd9c93.setContent(html_278afc99a61a83309da2cda0406d8a11);
+            
+        
+
+        marker_d55a7c08b2d55a512d5f92b93817efab.bindPopup(popup_e1a37a2c6e163f6ee078266914dd9c93)
+        ;
+
+        
+    
+    
+                marker_d55a7c08b2d55a512d5f92b93817efab.setIcon(icon_50a718ed1efb13c5de884407d62815bf);
+            
+    
+            var circle_marker_ceee8c75d540a891e71ec01be722d124 = L.circleMarker(
+                [-22.5061, -69.0083],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_00e0ff1f93f4011e2ddee321f56af563 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0ccbad9134c747358b1da451dbc9c4d8 = $(`<div id="html_0ccbad9134c747358b1da451dbc9c4d8" style="width: 100.0%; height: 100.0%;">Gabriela Mistral PM2.5: 28</div>`)[0];
+                popup_00e0ff1f93f4011e2ddee321f56af563.setContent(html_0ccbad9134c747358b1da451dbc9c4d8);
+            
+        
+
+        circle_marker_ceee8c75d540a891e71ec01be722d124.bindPopup(popup_00e0ff1f93f4011e2ddee321f56af563)
+        ;
+
+        
+    
+    
+            var poly_line_b37e0fd50e63f6f9e175896d293a210b = L.polyline(
+                [[-22.5061, -69.0083], [-22.46, -68.93]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            poly_line_b37e0fd50e63f6f9e175896d293a210b.bindTooltip(
+                `<div>
+                     Viento desde Gabriela Mistral hacia Calama (dif 28.5°)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_8563f37c627356e4f0821199db64ab4a = L.polyline(
+                [[-22.5061, -69.0083], [-22.513075647374414, -69.10805640502599]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var regular_polygon_marker_a611ca5962c7b5d361debb1aec5c5146 = new L.RegularPolygonMarker(
+                [-22.513075647374414, -69.10805640502599],
+                {
+  "stroke": true,
+  "color": "#3388ff",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "green",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 6,
+  "numberOfSides": 3,
+  "rotation": 266,
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var marker_22235103479fabc4904f71ec6bd54a5c = L.marker(
+                [-26.5917, -69.049],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_81198fb3753e0e061f35b7e68999cd63 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5fa0174651ec6eb1c1cb714ff3cb8915 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6c39c9a46ce6a8922b95e9581ffd770c = $(`<div id="html_6c39c9a46ce6a8922b95e9581ffd770c" style="width: 100.0%; height: 100.0%;">Mina: Salvador - Viento: 182°</div>`)[0];
+                popup_5fa0174651ec6eb1c1cb714ff3cb8915.setContent(html_6c39c9a46ce6a8922b95e9581ffd770c);
+            
+        
+
+        marker_22235103479fabc4904f71ec6bd54a5c.bindPopup(popup_5fa0174651ec6eb1c1cb714ff3cb8915)
+        ;
+
+        
+    
+    
+                marker_22235103479fabc4904f71ec6bd54a5c.setIcon(icon_81198fb3753e0e061f35b7e68999cd63);
+            
+    
+            var circle_marker_f541d4986ac17067188655e44ea0e232 = L.circleMarker(
+                [-26.5917, -69.049],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_b683255c4476a530664675d3228e7f3a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_390cc34b74f7eb6ba9b6a3d3786d372a = $(`<div id="html_390cc34b74f7eb6ba9b6a3d3786d372a" style="width: 100.0%; height: 100.0%;">Salvador PM2.5: 22</div>`)[0];
+                popup_b683255c4476a530664675d3228e7f3a.setContent(html_390cc34b74f7eb6ba9b6a3d3786d372a);
+            
+        
+
+        circle_marker_f541d4986ac17067188655e44ea0e232.bindPopup(popup_b683255c4476a530664675d3228e7f3a)
+        ;
+
+        
+    
+    
+            var marker_e4de5a72a8ff22f0b4af0899aa72af54 = L.marker(
+                [-33.5547, -70.0499],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_4d50ac6b40de3bc2243ff2a41bd76c97 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6b44940178b25a19f599036d48715789 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4d3f6f8fc91b2712229e2dd060a37923 = $(`<div id="html_4d3f6f8fc91b2712229e2dd060a37923" style="width: 100.0%; height: 100.0%;">Mina: Andina - Viento: 29°</div>`)[0];
+                popup_6b44940178b25a19f599036d48715789.setContent(html_4d3f6f8fc91b2712229e2dd060a37923);
+            
+        
+
+        marker_e4de5a72a8ff22f0b4af0899aa72af54.bindPopup(popup_6b44940178b25a19f599036d48715789)
+        ;
+
+        
+    
+    
+                marker_e4de5a72a8ff22f0b4af0899aa72af54.setIcon(icon_4d50ac6b40de3bc2243ff2a41bd76c97);
+            
+    
+            var circle_marker_3eb65271fb3390c08bbf9e34ce7f5995 = L.circleMarker(
+                [-33.5547, -70.0499],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_d7c82d021343c813254d38373c3ffc9f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_81e9b7fd87486579e0ba4268c62a70af = $(`<div id="html_81e9b7fd87486579e0ba4268c62a70af" style="width: 100.0%; height: 100.0%;">Andina PM2.5: 35</div>`)[0];
+                popup_d7c82d021343c813254d38373c3ffc9f.setContent(html_81e9b7fd87486579e0ba4268c62a70af);
+            
+        
+
+        circle_marker_3eb65271fb3390c08bbf9e34ce7f5995.bindPopup(popup_d7c82d021343c813254d38373c3ffc9f)
+        ;
+
+        
+    
+    
+            var marker_d92e8ac94fa1905dcc5d492811a59bdf = L.marker(
+                [-30.1815, -71.1811],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_2ef79609a75aa48e0649e353fe3cd378 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cbf0dff440f1b2e2532a24a07e81b0b4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_50d85b189b3c7d54a18aed5f23fe4bdf = $(`<div id="html_50d85b189b3c7d54a18aed5f23fe4bdf" style="width: 100.0%; height: 100.0%;">Mina: El Romeral - Viento: 346°</div>`)[0];
+                popup_cbf0dff440f1b2e2532a24a07e81b0b4.setContent(html_50d85b189b3c7d54a18aed5f23fe4bdf);
+            
+        
+
+        marker_d92e8ac94fa1905dcc5d492811a59bdf.bindPopup(popup_cbf0dff440f1b2e2532a24a07e81b0b4)
+        ;
+
+        
+    
+    
+                marker_d92e8ac94fa1905dcc5d492811a59bdf.setIcon(icon_2ef79609a75aa48e0649e353fe3cd378);
+            
+    
+            var circle_marker_b8e32d616aaa2ab83df9ea7014d6a2a0 = L.circleMarker(
+                [-30.1815, -71.1811],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_9a1fa7d628167d29cf097f922f1fc865 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dd5aca561f9a9076b147e0082ae1371e = $(`<div id="html_dd5aca561f9a9076b147e0082ae1371e" style="width: 100.0%; height: 100.0%;">El Romeral PM2.5: 20</div>`)[0];
+                popup_9a1fa7d628167d29cf097f922f1fc865.setContent(html_dd5aca561f9a9076b147e0082ae1371e);
+            
+        
+
+        circle_marker_b8e32d616aaa2ab83df9ea7014d6a2a0.bindPopup(popup_9a1fa7d628167d29cf097f922f1fc865)
+        ;
+
+        
+    
+    
+            var poly_line_08b1de354663ab82d96db9b6619c1811 = L.polyline(
+                [[-30.1815, -71.1811], [-29.9045, -71.2489]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            poly_line_08b1de354663ab82d96db9b6619c1811.bindTooltip(
+                `<div>
+                     Viento desde El Romeral hacia La Serena (dif 2.0°)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_7fbcc30a6b58ad6315ff177237cebf28 = L.polyline(
+                [[-30.1815, -71.1811], [-30.2785295726276, -71.15690781044003]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var regular_polygon_marker_d684afca299e37a78e19d9077704c44a = new L.RegularPolygonMarker(
+                [-30.2785295726276, -71.15690781044003],
+                {
+  "stroke": true,
+  "color": "#3388ff",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "red",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 6,
+  "numberOfSides": 3,
+  "rotation": 166,
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var marker_636445ea80e4eeb70e4dec454f5e6523 = L.marker(
+                [-21.515, -68.3895],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_664847060fadea591d898e046b6c22d2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3b9589e891c325ed4724f88e5e9550a7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0b7cb0e93cdd30e624c6ac9bebec34fb = $(`<div id="html_0b7cb0e93cdd30e624c6ac9bebec34fb" style="width: 100.0%; height: 100.0%;">Mina: Cerro Negro Norte - Viento: 350°</div>`)[0];
+                popup_3b9589e891c325ed4724f88e5e9550a7.setContent(html_0b7cb0e93cdd30e624c6ac9bebec34fb);
+            
+        
+
+        marker_636445ea80e4eeb70e4dec454f5e6523.bindPopup(popup_3b9589e891c325ed4724f88e5e9550a7)
+        ;
+
+        
+    
+    
+                marker_636445ea80e4eeb70e4dec454f5e6523.setIcon(icon_664847060fadea591d898e046b6c22d2);
+            
+    
+            var circle_marker_426300423e401aefcfb35003d0b6820b = L.circleMarker(
+                [-21.515, -68.3895],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_a96c324cc8122713cc1930cb6eb767b7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b5291b8c7a3a3f6956d410f63ba05c79 = $(`<div id="html_b5291b8c7a3a3f6956d410f63ba05c79" style="width: 100.0%; height: 100.0%;">Cerro Negro Norte PM2.5: 15</div>`)[0];
+                popup_a96c324cc8122713cc1930cb6eb767b7.setContent(html_b5291b8c7a3a3f6956d410f63ba05c79);
+            
+        
+
+        circle_marker_426300423e401aefcfb35003d0b6820b.bindPopup(popup_a96c324cc8122713cc1930cb6eb767b7)
+        ;
+
+        
+    
+    
+            var marker_42011e79328bf631fbe710abba82fe49 = L.marker(
+                [-29.9958, -70.7567],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_70771d19bd72dc246b38ec2087df22a1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_28e78ef407c47dc63288a108983067ad = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8d2374b847b3e0820c16a09b5695a727 = $(`<div id="html_8d2374b847b3e0820c16a09b5695a727" style="width: 100.0%; height: 100.0%;">Mina: Los Colorados - Viento: 263°</div>`)[0];
+                popup_28e78ef407c47dc63288a108983067ad.setContent(html_8d2374b847b3e0820c16a09b5695a727);
+            
+        
+
+        marker_42011e79328bf631fbe710abba82fe49.bindPopup(popup_28e78ef407c47dc63288a108983067ad)
+        ;
+
+        
+    
+    
+                marker_42011e79328bf631fbe710abba82fe49.setIcon(icon_70771d19bd72dc246b38ec2087df22a1);
+            
+    
+            var circle_marker_bffe8e5dacb78c799bbce39e2fa616db = L.circleMarker(
+                [-29.9958, -70.7567],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_6b283c3c06a31f93e7a07bc397b7380a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dfa6d4393000085c673ff43dd684e7e6 = $(`<div id="html_dfa6d4393000085c673ff43dd684e7e6" style="width: 100.0%; height: 100.0%;">Los Colorados PM2.5: 25</div>`)[0];
+                popup_6b283c3c06a31f93e7a07bc397b7380a.setContent(html_dfa6d4393000085c673ff43dd684e7e6);
+            
+        
+
+        circle_marker_bffe8e5dacb78c799bbce39e2fa616db.bindPopup(popup_6b283c3c06a31f93e7a07bc397b7380a)
+        ;
+
+        
+    
+    
+            var poly_line_8223043128ae92a4610cd41b63f12262 = L.polyline(
+                [[-29.9958, -70.7567], [-29.9045, -71.2489]],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "yellow", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            poly_line_8223043128ae92a4610cd41b63f12262.bindTooltip(
+                `<div>
+                     Viento desde Los Colorados hacia La Serena (dif 19.0°)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_76cf011186b2e5c64eff5dc2d18dac7c = L.polyline(
+                [[-29.9958, -70.7567], [-29.983613065659483, -70.65744538483587]],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "yellow", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var regular_polygon_marker_87eda6bb1c7eaf22bc6bb6480fb21d32 = new L.RegularPolygonMarker(
+                [-29.983613065659483, -70.65744538483587],
+                {
+  "stroke": true,
+  "color": "#3388ff",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "yellow",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 6,
+  "numberOfSides": 3,
+  "rotation": 83,
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var marker_3190a5aff55853e460ab0257bfcce44d = L.marker(
+                [-32.7036, -70.7795],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_7d0f0e01b0fb737610099eae82e32af6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ecf2116d158692fdf6b700c26e663c56 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5a6c14c38120d85803fbdcc731f0f14c = $(`<div id="html_5a6c14c38120d85803fbdcc731f0f14c" style="width: 100.0%; height: 100.0%;">Mina: Los Pelambres - Viento: 73°</div>`)[0];
+                popup_ecf2116d158692fdf6b700c26e663c56.setContent(html_5a6c14c38120d85803fbdcc731f0f14c);
+            
+        
+
+        marker_3190a5aff55853e460ab0257bfcce44d.bindPopup(popup_ecf2116d158692fdf6b700c26e663c56)
+        ;
+
+        
+    
+    
+                marker_3190a5aff55853e460ab0257bfcce44d.setIcon(icon_7d0f0e01b0fb737610099eae82e32af6);
+            
+    
+            var circle_marker_42cc15564bb6082de19e1756167617b7 = L.circleMarker(
+                [-32.7036, -70.7795],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_a4db342f3bbd5a3838c17ce0eac56ef3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_35b7ad7fa4ff7db826e48a6c3fec57a7 = $(`<div id="html_35b7ad7fa4ff7db826e48a6c3fec57a7" style="width: 100.0%; height: 100.0%;">Los Pelambres PM2.5: 18</div>`)[0];
+                popup_a4db342f3bbd5a3838c17ce0eac56ef3.setContent(html_35b7ad7fa4ff7db826e48a6c3fec57a7);
+            
+        
+
+        circle_marker_42cc15564bb6082de19e1756167617b7.bindPopup(popup_a4db342f3bbd5a3838c17ce0eac56ef3)
+        ;
+
+        
+    
+    
+            var marker_47d77efd405aa4750da5cd32d4cf14bd = L.marker(
+                [-22.5055, -69.1647],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_3320a63412b31a14de1fe54ff0f60cff = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1839abba1913e60ea6ab4d55ca1ad83f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ec5d9e5d4ad77cacce52dadf1f9f01e9 = $(`<div id="html_ec5d9e5d4ad77cacce52dadf1f9f01e9" style="width: 100.0%; height: 100.0%;">Mina: Centinela - Viento: 73°</div>`)[0];
+                popup_1839abba1913e60ea6ab4d55ca1ad83f.setContent(html_ec5d9e5d4ad77cacce52dadf1f9f01e9);
+            
+        
+
+        marker_47d77efd405aa4750da5cd32d4cf14bd.bindPopup(popup_1839abba1913e60ea6ab4d55ca1ad83f)
+        ;
+
+        
+    
+    
+                marker_47d77efd405aa4750da5cd32d4cf14bd.setIcon(icon_3320a63412b31a14de1fe54ff0f60cff);
+            
+    
+            var circle_marker_b25e491da75561ebc2bf95f767c881b2 = L.circleMarker(
+                [-22.5055, -69.1647],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_b79ce00b260a42a1a7fbd15523f84dde = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7d94f668e79292f2cf689ec3c88a7426 = $(`<div id="html_7d94f668e79292f2cf689ec3c88a7426" style="width: 100.0%; height: 100.0%;">Centinela PM2.5: 22</div>`)[0];
+                popup_b79ce00b260a42a1a7fbd15523f84dde.setContent(html_7d94f668e79292f2cf689ec3c88a7426);
+            
+        
+
+        circle_marker_b25e491da75561ebc2bf95f767c881b2.bindPopup(popup_b79ce00b260a42a1a7fbd15523f84dde)
+        ;
+
+        
+    
+    
+            var poly_line_af93e921ba47325d64f8b75f9b49c89d = L.polyline(
+                [[-22.5055, -69.1647], [-22.46, -68.93]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            poly_line_af93e921ba47325d64f8b75f9b49c89d.bindTooltip(
+                `<div>
+                     Viento desde Centinela hacia Calama (dif 5.2°)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_f6b15b9aacd86f3c6048fdccd6019a31 = L.polyline(
+                [[-22.5055, -69.1647], [-22.534737170472276, -69.2603304755963]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var regular_polygon_marker_282e4b6fdcd13170e34052eb662155c9 = new L.RegularPolygonMarker(
+                [-22.534737170472276, -69.2603304755963],
+                {
+  "stroke": true,
+  "color": "#3388ff",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "red",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 6,
+  "numberOfSides": 3,
+  "rotation": 253,
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var marker_57640ef0330b4d862fd7ece618dc4705 = L.marker(
+                [-24.4857, -69.018],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_b95ebbe3f8251243229b83c66f0d88fc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c9a8c474a22402a8cb515242d0ea5295 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b5510c436d09a14e5588e85bfabe2583 = $(`<div id="html_b5510c436d09a14e5588e85bfabe2583" style="width: 100.0%; height: 100.0%;">Mina: Antucoya - Viento: 111°</div>`)[0];
+                popup_c9a8c474a22402a8cb515242d0ea5295.setContent(html_b5510c436d09a14e5588e85bfabe2583);
+            
+        
+
+        marker_57640ef0330b4d862fd7ece618dc4705.bindPopup(popup_c9a8c474a22402a8cb515242d0ea5295)
+        ;
+
+        
+    
+    
+                marker_57640ef0330b4d862fd7ece618dc4705.setIcon(icon_b95ebbe3f8251243229b83c66f0d88fc);
+            
+    
+            var circle_marker_3d68cba6e570c5e163057060578e0db2 = L.circleMarker(
+                [-24.4857, -69.018],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_44130b4ff20836a1cce0662ed9d33e00 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_de8c493819aec54fc7482874a6fe499e = $(`<div id="html_de8c493819aec54fc7482874a6fe499e" style="width: 100.0%; height: 100.0%;">Antucoya PM2.5: 35</div>`)[0];
+                popup_44130b4ff20836a1cce0662ed9d33e00.setContent(html_de8c493819aec54fc7482874a6fe499e);
+            
+        
+
+        circle_marker_3d68cba6e570c5e163057060578e0db2.bindPopup(popup_44130b4ff20836a1cce0662ed9d33e00)
+        ;
+
+        
+    
+    
+            var marker_1df6522c5c7e6847310b2c06a357d65f = L.marker(
+                [-22.5577, -69.563],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_828be28ba0b13f3618f37526707dcb41 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a9592b2540034ab269fdaf1c1f25608f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_88d5c97883ca54d18eeaa6bc9c4517f5 = $(`<div id="html_88d5c97883ca54d18eeaa6bc9c4517f5" style="width: 100.0%; height: 100.0%;">Mina: Zaldívar - Viento: 90°</div>`)[0];
+                popup_a9592b2540034ab269fdaf1c1f25608f.setContent(html_88d5c97883ca54d18eeaa6bc9c4517f5);
+            
+        
+
+        marker_1df6522c5c7e6847310b2c06a357d65f.bindPopup(popup_a9592b2540034ab269fdaf1c1f25608f)
+        ;
+
+        
+    
+    
+                marker_1df6522c5c7e6847310b2c06a357d65f.setIcon(icon_828be28ba0b13f3618f37526707dcb41);
+            
+    
+            var circle_marker_fbc5eab04afb4b51ad36a3953d2bd455 = L.circleMarker(
+                [-22.5577, -69.563],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_44118e307f6e8d076aeb8f8524dab399 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_04e705571f390adf2f97541156b3daa7 = $(`<div id="html_04e705571f390adf2f97541156b3daa7" style="width: 100.0%; height: 100.0%;">Zaldívar PM2.5: 25</div>`)[0];
+                popup_44118e307f6e8d076aeb8f8524dab399.setContent(html_04e705571f390adf2f97541156b3daa7);
+            
+        
+
+        circle_marker_fbc5eab04afb4b51ad36a3953d2bd455.bindPopup(popup_44118e307f6e8d076aeb8f8524dab399)
+        ;
+
+        
+    
+    
+            var poly_line_30be1d25633b5ecfbc36614eb6b4a06f = L.polyline(
+                [[-22.5577, -69.563], [-22.46, -68.93]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            poly_line_30be1d25633b5ecfbc36614eb6b4a06f.bindTooltip(
+                `<div>
+                     Viento desde Zaldívar hacia Calama (dif 9.4°)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_052448a20a8aa1c1a1d392ec7a955050 = L.polyline(
+                [[-22.5577, -69.563], [-22.5577, -69.663]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var regular_polygon_marker_6e7ba53de130fec19d5eb488db621870 = new L.RegularPolygonMarker(
+                [-22.5577, -69.663],
+                {
+  "stroke": true,
+  "color": "#3388ff",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "red",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 6,
+  "numberOfSides": 3,
+  "rotation": 270,
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var marker_3e4f171b18fe2b8dd6fc46caee6db6bd = L.marker(
+                [-22.7171, -69.6875],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_2dcbc646fabb3b40213cda3a0e0051b1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8a8eb5123d63bde7a88dfb617bac2aa6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cf445f96c52720ba20b4a27dcb8022e5 = $(`<div id="html_cf445f96c52720ba20b4a27dcb8022e5" style="width: 100.0%; height: 100.0%;">Mina: Spence - Viento: 107°</div>`)[0];
+                popup_8a8eb5123d63bde7a88dfb617bac2aa6.setContent(html_cf445f96c52720ba20b4a27dcb8022e5);
+            
+        
+
+        marker_3e4f171b18fe2b8dd6fc46caee6db6bd.bindPopup(popup_8a8eb5123d63bde7a88dfb617bac2aa6)
+        ;
+
+        
+    
+    
+                marker_3e4f171b18fe2b8dd6fc46caee6db6bd.setIcon(icon_2dcbc646fabb3b40213cda3a0e0051b1);
+            
+    
+            var circle_marker_29b8e54a592fb11a8edecddeacba3777 = L.circleMarker(
+                [-22.7171, -69.6875],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_0c64ce0f8a2a1cbc99edf572f889fbea = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e10d851e6385c468c820a3ca41b1ea37 = $(`<div id="html_e10d851e6385c468c820a3ca41b1ea37" style="width: 100.0%; height: 100.0%;">Spence PM2.5: 20</div>`)[0];
+                popup_0c64ce0f8a2a1cbc99edf572f889fbea.setContent(html_e10d851e6385c468c820a3ca41b1ea37);
+            
+        
+
+        circle_marker_29b8e54a592fb11a8edecddeacba3777.bindPopup(popup_0c64ce0f8a2a1cbc99edf572f889fbea)
+        ;
+
+        
+    
+    
+            var marker_3e944bf87a7b812d50471633095784ed = L.marker(
+                [-28.6975, -70.8825],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_1ff22672f8c5e51fd55b3bf023f5b9ce = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2e0fec3e053a5e87e8b905f756383e23 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_abb73d8b98e9b071f3267a86a0b72a5a = $(`<div id="html_abb73d8b98e9b071f3267a86a0b72a5a" style="width: 100.0%; height: 100.0%;">Mina: Cerro Colorado - Viento: 77°</div>`)[0];
+                popup_2e0fec3e053a5e87e8b905f756383e23.setContent(html_abb73d8b98e9b071f3267a86a0b72a5a);
+            
+        
+
+        marker_3e944bf87a7b812d50471633095784ed.bindPopup(popup_2e0fec3e053a5e87e8b905f756383e23)
+        ;
+
+        
+    
+    
+                marker_3e944bf87a7b812d50471633095784ed.setIcon(icon_1ff22672f8c5e51fd55b3bf023f5b9ce);
+            
+    
+            var circle_marker_5c19573aeef6d9e39a516bc003c1da1f = L.circleMarker(
+                [-28.6975, -70.8825],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_d823f9c74f2e2e0b59c54159e7f95d1a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8c17f42ad94c8c4499309b9d6a0dd7dd = $(`<div id="html_8c17f42ad94c8c4499309b9d6a0dd7dd" style="width: 100.0%; height: 100.0%;">Cerro Colorado PM2.5: 20</div>`)[0];
+                popup_d823f9c74f2e2e0b59c54159e7f95d1a.setContent(html_8c17f42ad94c8c4499309b9d6a0dd7dd);
+            
+        
+
+        circle_marker_5c19573aeef6d9e39a516bc003c1da1f.bindPopup(popup_d823f9c74f2e2e0b59c54159e7f95d1a)
+        ;
+
+        
+    
+    
+            var marker_6ecda9cdbd6ea69d2144b2e5a279fdea = L.marker(
+                [-20.0467, -69.7827],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_91dd510c3e878ce9e5d1e4df35e096c9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6edf341aaf4fa923481d7d40a70d613e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4fdad171121363ea53630c7b20fd6708 = $(`<div id="html_4fdad171121363ea53630c7b20fd6708" style="width: 100.0%; height: 100.0%;">Mina: Quebrada Blanca - Viento: 218°</div>`)[0];
+                popup_6edf341aaf4fa923481d7d40a70d613e.setContent(html_4fdad171121363ea53630c7b20fd6708);
+            
+        
+
+        marker_6ecda9cdbd6ea69d2144b2e5a279fdea.bindPopup(popup_6edf341aaf4fa923481d7d40a70d613e)
+        ;
+
+        
+    
+    
+                marker_6ecda9cdbd6ea69d2144b2e5a279fdea.setIcon(icon_91dd510c3e878ce9e5d1e4df35e096c9);
+            
+    
+            var circle_marker_69f30433e6bfaa2a4ce26188c55f2f71 = L.circleMarker(
+                [-20.0467, -69.7827],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_c72d3ed915b80907b3277046f27a78e2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eeb88ee5e7629c24a18751f1ef9506f8 = $(`<div id="html_eeb88ee5e7629c24a18751f1ef9506f8" style="width: 100.0%; height: 100.0%;">Quebrada Blanca PM2.5: 30</div>`)[0];
+                popup_c72d3ed915b80907b3277046f27a78e2.setContent(html_eeb88ee5e7629c24a18751f1ef9506f8);
+            
+        
+
+        circle_marker_69f30433e6bfaa2a4ce26188c55f2f71.bindPopup(popup_c72d3ed915b80907b3277046f27a78e2)
+        ;
+
+        
+    
+    
+            var poly_line_bf03183df0bb5f8d738f2acdf3c7b13e = L.polyline(
+                [[-20.0467, -69.7827], [-20.2306, -70.139]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            poly_line_bf03183df0bb5f8d738f2acdf3c7b13e.bindTooltip(
+                `<div>
+                     Viento desde Quebrada Blanca hacia Iquique (dif 23.1°)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_1db2e490fe7f7b43a28bb79eebb6b37b = L.polyline(
+                [[-20.0467, -69.7827], [-19.96789892463933, -69.72113385246745]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var regular_polygon_marker_f4a080a20fb78505830c077b0d331b20 = new L.RegularPolygonMarker(
+                [-19.96789892463933, -69.72113385246745],
+                {
+  "stroke": true,
+  "color": "#3388ff",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "green",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 6,
+  "numberOfSides": 3,
+  "rotation": 38,
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var marker_5ee95cf9987fbe158173e6665c20f251 = L.marker(
+                [-30.7208, -71.3487],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_53a87702d3201712d4a2a548c2e99c11 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cc85fef4bf1b601acf9a4361304c06ba = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d05378a03ca8fa61dd40e91da2a19f14 = $(`<div id="html_d05378a03ca8fa61dd40e91da2a19f14" style="width: 100.0%; height: 100.0%;">Mina: Carmen de Andacollo - Viento: 230°</div>`)[0];
+                popup_cc85fef4bf1b601acf9a4361304c06ba.setContent(html_d05378a03ca8fa61dd40e91da2a19f14);
+            
+        
+
+        marker_5ee95cf9987fbe158173e6665c20f251.bindPopup(popup_cc85fef4bf1b601acf9a4361304c06ba)
+        ;
+
+        
+    
+    
+                marker_5ee95cf9987fbe158173e6665c20f251.setIcon(icon_53a87702d3201712d4a2a548c2e99c11);
+            
+    
+            var circle_marker_702c53590d8327eda1416c1f787b0c1c = L.circleMarker(
+                [-30.7208, -71.3487],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_ce89b563e81cf56990dddbf8acf7df2f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8d42efc91a36267dc24818da7271c2ef = $(`<div id="html_8d42efc91a36267dc24818da7271c2ef" style="width: 100.0%; height: 100.0%;">Carmen de Andacollo PM2.5: 22</div>`)[0];
+                popup_ce89b563e81cf56990dddbf8acf7df2f.setContent(html_8d42efc91a36267dc24818da7271c2ef);
+            
+        
+
+        circle_marker_702c53590d8327eda1416c1f787b0c1c.bindPopup(popup_ce89b563e81cf56990dddbf8acf7df2f)
+        ;
+
+        
+    
+    
+            var marker_95d19c5ca9bf02d68728689220bbc190 = L.marker(
+                [-20.0161, -69.7075],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_b87246383b1c700b746820b7ef0421f2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bb46104cb282cc68e3429135cec78b7d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_91eb33146e295c6d4887d9953f4e8866 = $(`<div id="html_91eb33146e295c6d4887d9953f4e8866" style="width: 100.0%; height: 100.0%;">Mina: El Abra - Viento: 218°</div>`)[0];
+                popup_bb46104cb282cc68e3429135cec78b7d.setContent(html_91eb33146e295c6d4887d9953f4e8866);
+            
+        
+
+        marker_95d19c5ca9bf02d68728689220bbc190.bindPopup(popup_bb46104cb282cc68e3429135cec78b7d)
+        ;
+
+        
+    
+    
+                marker_95d19c5ca9bf02d68728689220bbc190.setIcon(icon_b87246383b1c700b746820b7ef0421f2);
+            
+    
+            var circle_marker_48c55dfc9386ed46a65b57c8c1284aa8 = L.circleMarker(
+                [-20.0161, -69.7075],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_a2a0e58038ccdc50159c27f929f26dc0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a5ed93d8dbf0c2902bf98c2cfff79e26 = $(`<div id="html_a5ed93d8dbf0c2902bf98c2cfff79e26" style="width: 100.0%; height: 100.0%;">El Abra PM2.5: 28</div>`)[0];
+                popup_a2a0e58038ccdc50159c27f929f26dc0.setContent(html_a5ed93d8dbf0c2902bf98c2cfff79e26);
+            
+        
+
+        circle_marker_48c55dfc9386ed46a65b57c8c1284aa8.bindPopup(popup_a2a0e58038ccdc50159c27f929f26dc0)
+        ;
+
+        
+    
+    
+            var poly_line_438e4d455af4e5371bebe45331fa6507 = L.polyline(
+                [[-20.0161, -69.7075], [-20.2306, -70.139]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            poly_line_438e4d455af4e5371bebe45331fa6507.bindTooltip(
+                `<div>
+                     Viento desde El Abra hacia Iquique (dif 24.0°)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_8bdf2242b84a825da20376ddeed4db8b = L.polyline(
+                [[-20.0161, -69.7075], [-19.93729892463933, -69.64593385246744]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var regular_polygon_marker_f2b53bc2890d091030b5cd80a048cf09 = new L.RegularPolygonMarker(
+                [-19.93729892463933, -69.64593385246744],
+                {
+  "stroke": true,
+  "color": "#3388ff",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "green",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 6,
+  "numberOfSides": 3,
+  "rotation": 38,
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var marker_3c045720fc603f6f3bf2e08ff0aecb63 = L.marker(
+                [-27.1091, -69.4307],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_4002f62fe4c8238782638181793f672b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_826e11d7ac3fc3280cc022c02df9125d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e0eb2a676252ca032c8d85a0df33dcb4 = $(`<div id="html_e0eb2a676252ca032c8d85a0df33dcb4" style="width: 100.0%; height: 100.0%;">Mina: La Coipa - Viento: 90°</div>`)[0];
+                popup_826e11d7ac3fc3280cc022c02df9125d.setContent(html_e0eb2a676252ca032c8d85a0df33dcb4);
+            
+        
+
+        marker_3c045720fc603f6f3bf2e08ff0aecb63.bindPopup(popup_826e11d7ac3fc3280cc022c02df9125d)
+        ;
+
+        
+    
+    
+                marker_3c045720fc603f6f3bf2e08ff0aecb63.setIcon(icon_4002f62fe4c8238782638181793f672b);
+            
+    
+            var circle_marker_156662cc2c7e025becd69fa13b356701 = L.circleMarker(
+                [-27.1091, -69.4307],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_98b38f5daa1576d8ba81d8c1df9aa315 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_618c9483ad45c1c73a9ae2d23f2053b4 = $(`<div id="html_618c9483ad45c1c73a9ae2d23f2053b4" style="width: 100.0%; height: 100.0%;">La Coipa PM2.5: 25</div>`)[0];
+                popup_98b38f5daa1576d8ba81d8c1df9aa315.setContent(html_618c9483ad45c1c73a9ae2d23f2053b4);
+            
+        
+
+        circle_marker_156662cc2c7e025becd69fa13b356701.bindPopup(popup_98b38f5daa1576d8ba81d8c1df9aa315)
+        ;
+
+        
+    
+    
+            var marker_fd0c8e28c0006aed295574ef9d8edb39 = L.marker(
+                [-27.3275, -69.1036],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_811c1d700f24b20ee0b9fd70bd45250c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_41e8e5360a7059a5affd1e84ef740a1c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d0a2d7039ddbad644e8dd429dd282e2c = $(`<div id="html_d0a2d7039ddbad644e8dd429dd282e2c" style="width: 100.0%; height: 100.0%;">Mina: Maricunga - Viento: 92°</div>`)[0];
+                popup_41e8e5360a7059a5affd1e84ef740a1c.setContent(html_d0a2d7039ddbad644e8dd429dd282e2c);
+            
+        
+
+        marker_fd0c8e28c0006aed295574ef9d8edb39.bindPopup(popup_41e8e5360a7059a5affd1e84ef740a1c)
+        ;
+
+        
+    
+    
+                marker_fd0c8e28c0006aed295574ef9d8edb39.setIcon(icon_811c1d700f24b20ee0b9fd70bd45250c);
+            
+    
+            var circle_marker_2a8a6c1454b3f389836af4634aeae2b4 = L.circleMarker(
+                [-27.3275, -69.1036],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_29a6ae498cc7cb3c84f04d46551d721c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dfffe0f5f0e2f009bfda89270d8d951b = $(`<div id="html_dfffe0f5f0e2f009bfda89270d8d951b" style="width: 100.0%; height: 100.0%;">Maricunga PM2.5: 30</div>`)[0];
+                popup_29a6ae498cc7cb3c84f04d46551d721c.setContent(html_dfffe0f5f0e2f009bfda89270d8d951b);
+            
+        
+
+        circle_marker_2a8a6c1454b3f389836af4634aeae2b4.bindPopup(popup_29a6ae498cc7cb3c84f04d46551d721c)
+        ;
+
+        
+    
+    
+            var marker_32296254cecfc82a345d0c8e2a457bc2 = L.marker(
+                [-28.2345, -69.1195],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_cf101c553f0ba7271a91cc4ba04341b3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6eed5a1dbd0e7aef84b33e283eb22af0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a1a974b3e62423cf7bb87197f568eb6d = $(`<div id="html_a1a974b3e62423cf7bb87197f568eb6d" style="width: 100.0%; height: 100.0%;">Mina: Candelaria - Viento: 180°</div>`)[0];
+                popup_6eed5a1dbd0e7aef84b33e283eb22af0.setContent(html_a1a974b3e62423cf7bb87197f568eb6d);
+            
+        
+
+        marker_32296254cecfc82a345d0c8e2a457bc2.bindPopup(popup_6eed5a1dbd0e7aef84b33e283eb22af0)
+        ;
+
+        
+    
+    
+                marker_32296254cecfc82a345d0c8e2a457bc2.setIcon(icon_cf101c553f0ba7271a91cc4ba04341b3);
+            
+    
+            var circle_marker_1ebdc0c04eb4589c780c31126287d35c = L.circleMarker(
+                [-28.2345, -69.1195],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_1777a85b616ca57fc3f1b75cf7fbf26b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d2b8fb71afac92ed58317cb8493a49a4 = $(`<div id="html_d2b8fb71afac92ed58317cb8493a49a4" style="width: 100.0%; height: 100.0%;">Candelaria PM2.5: 18</div>`)[0];
+                popup_1777a85b616ca57fc3f1b75cf7fbf26b.setContent(html_d2b8fb71afac92ed58317cb8493a49a4);
+            
+        
+
+        circle_marker_1ebdc0c04eb4589c780c31126287d35c.bindPopup(popup_1777a85b616ca57fc3f1b75cf7fbf26b)
+        ;
+
+        
+    
+    
+            var marker_6a7b4214e2fb45f6a153b3761e4b5018 = L.marker(
+                [-27.109, -68.499],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_87790b40acb7749557b11792ece57351 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_632b1b42ec0e16eba2d8b3bfbb679e62 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_377ff152f8e5749e8b05a8e4da7e95a6 = $(`<div id="html_377ff152f8e5749e8b05a8e4da7e95a6" style="width: 100.0%; height: 100.0%;">Mina: Ojos del Salado - Viento: 153°</div>`)[0];
+                popup_632b1b42ec0e16eba2d8b3bfbb679e62.setContent(html_377ff152f8e5749e8b05a8e4da7e95a6);
+            
+        
+
+        marker_6a7b4214e2fb45f6a153b3761e4b5018.bindPopup(popup_632b1b42ec0e16eba2d8b3bfbb679e62)
+        ;
+
+        
+    
+    
+                marker_6a7b4214e2fb45f6a153b3761e4b5018.setIcon(icon_87790b40acb7749557b11792ece57351);
+            
+    
+            var circle_marker_f01b124a015e2c0c1f7530667f6a4076 = L.circleMarker(
+                [-27.109, -68.499],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_883c7d3c55fc0e4078c227fc6fa1186d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5bd4aa81cb052a7ae84c7d8bc0487a44 = $(`<div id="html_5bd4aa81cb052a7ae84c7d8bc0487a44" style="width: 100.0%; height: 100.0%;">Ojos del Salado PM2.5: 15</div>`)[0];
+                popup_883c7d3c55fc0e4078c227fc6fa1186d.setContent(html_5bd4aa81cb052a7ae84c7d8bc0487a44);
+            
+        
+
+        circle_marker_f01b124a015e2c0c1f7530667f6a4076.bindPopup(popup_883c7d3c55fc0e4078c227fc6fa1186d)
+        ;
+
+        
+    
+    
+            var marker_275cc24d25528a79bc4e179b86610875 = L.marker(
+                [-27.2492, -69.9303],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_3bc6946b313e862867727fe72e2e80f5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4eeab9e93da9bb81014bf291116d4f10 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4ba1f326cb80043e735d45f4ec5ae402 = $(`<div id="html_4ba1f326cb80043e735d45f4ec5ae402" style="width: 100.0%; height: 100.0%;">Mina: El Peñón - Viento: 315°</div>`)[0];
+                popup_4eeab9e93da9bb81014bf291116d4f10.setContent(html_4ba1f326cb80043e735d45f4ec5ae402);
+            
+        
+
+        marker_275cc24d25528a79bc4e179b86610875.bindPopup(popup_4eeab9e93da9bb81014bf291116d4f10)
+        ;
+
+        
+    
+    
+                marker_275cc24d25528a79bc4e179b86610875.setIcon(icon_3bc6946b313e862867727fe72e2e80f5);
+            
+    
+            var circle_marker_f8cb6b72c1159035a850dc0691d4d8e6 = L.circleMarker(
+                [-27.2492, -69.9303],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_ddaad20adbcc54d0351025883aff5e34 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ba20e021b9959ed3f6262f2ae0b84e83 = $(`<div id="html_ba20e021b9959ed3f6262f2ae0b84e83" style="width: 100.0%; height: 100.0%;">El Peñón PM2.5: 28</div>`)[0];
+                popup_ddaad20adbcc54d0351025883aff5e34.setContent(html_ba20e021b9959ed3f6262f2ae0b84e83);
+            
+        
+
+        circle_marker_f8cb6b72c1159035a850dc0691d4d8e6.bindPopup(popup_ddaad20adbcc54d0351025883aff5e34)
+        ;
+
+        
+    
+    
+            var marker_e6d05cb902e0da3ac5a276b1ac25e207 = L.marker(
+                [-22.4855, -69.008],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_0847158fd4e24950ca9e159122f33c69 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cefe409d8cca14e53ccfd50a874da54a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0530076298c571da329e7a4bff34971b = $(`<div id="html_0530076298c571da329e7a4bff34971b" style="width: 100.0%; height: 100.0%;">Mina: Mantos Blancos - Viento: 86°</div>`)[0];
+                popup_cefe409d8cca14e53ccfd50a874da54a.setContent(html_0530076298c571da329e7a4bff34971b);
+            
+        
+
+        marker_e6d05cb902e0da3ac5a276b1ac25e207.bindPopup(popup_cefe409d8cca14e53ccfd50a874da54a)
+        ;
+
+        
+    
+    
+                marker_e6d05cb902e0da3ac5a276b1ac25e207.setIcon(icon_0847158fd4e24950ca9e159122f33c69);
+            
+    
+            var circle_marker_a66de4111debb85413448a71031e7f06 = L.circleMarker(
+                [-22.4855, -69.008],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_2b7e1c55b5378794187f7b5006ae331d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aa61076a8264354bbe3d561ebfcca753 = $(`<div id="html_aa61076a8264354bbe3d561ebfcca753" style="width: 100.0%; height: 100.0%;">Mantos Blancos PM2.5: 22</div>`)[0];
+                popup_2b7e1c55b5378794187f7b5006ae331d.setContent(html_aa61076a8264354bbe3d561ebfcca753);
+            
+        
+
+        circle_marker_a66de4111debb85413448a71031e7f06.bindPopup(popup_2b7e1c55b5378794187f7b5006ae331d)
+        ;
+
+        
+    
+    
+            var poly_line_17e42ea8c3099a8013f80582749cfc61 = L.polyline(
+                [[-22.4855, -69.008], [-22.46, -68.93]],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "yellow", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            poly_line_17e42ea8c3099a8013f80582749cfc61.bindTooltip(
+                `<div>
+                     Viento desde Mantos Blancos hacia Calama (dif 15.5°)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_8515c1a67e6bb333c7c28c0ec0604e4d = L.polyline(
+                [[-22.4855, -69.008], [-22.492475647374413, -69.10775640502598]],
+                {"bubblingMouseEvents": true, "color": "yellow", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "yellow", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var regular_polygon_marker_b8da10937d43c6cb8d8ecfd8b4fc79f8 = new L.RegularPolygonMarker(
+                [-22.492475647374413, -69.10775640502598],
+                {
+  "stroke": true,
+  "color": "#3388ff",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "yellow",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 6,
+  "numberOfSides": 3,
+  "rotation": 266,
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var marker_5c4891d256ebf95b6f431fccd84649f5 = L.marker(
+                [-26.1376, -70.1265],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_727ea551a85ccd3f93a0c6435fb3a06a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b2250de554f92dfc4dff11b43de1e29f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2802569930ecd4e2f4e86691f815a83e = $(`<div id="html_2802569930ecd4e2f4e86691f815a83e" style="width: 100.0%; height: 100.0%;">Mina: Mantoverde - Viento: 132°</div>`)[0];
+                popup_b2250de554f92dfc4dff11b43de1e29f.setContent(html_2802569930ecd4e2f4e86691f815a83e);
+            
+        
+
+        marker_5c4891d256ebf95b6f431fccd84649f5.bindPopup(popup_b2250de554f92dfc4dff11b43de1e29f)
+        ;
+
+        
+    
+    
+                marker_5c4891d256ebf95b6f431fccd84649f5.setIcon(icon_727ea551a85ccd3f93a0c6435fb3a06a);
+            
+    
+            var circle_marker_2aff228129d96813b740939bf5f5ad7a = L.circleMarker(
+                [-26.1376, -70.1265],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_345301c8c6ea43a913f7363b23720aee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1437ec833a823287d31a569709739cfd = $(`<div id="html_1437ec833a823287d31a569709739cfd" style="width: 100.0%; height: 100.0%;">Mantoverde PM2.5: 20</div>`)[0];
+                popup_345301c8c6ea43a913f7363b23720aee.setContent(html_1437ec833a823287d31a569709739cfd);
+            
+        
+
+        circle_marker_2aff228129d96813b740939bf5f5ad7a.bindPopup(popup_345301c8c6ea43a913f7363b23720aee)
+        ;
+
+        
+    
+    
+            var marker_5c5a596e59f00d192e4a205e0bc82c33 = L.marker(
+                [-21.5692, -68.5581],
+                {
+}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+            var icon_bf67ea58d29eca08ac7d38544ebd6686 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9cf0cd80e696c9433b49f42100624ef8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_df77aa7cc3f62060e638987134f45d2a = $(`<div id="html_df77aa7cc3f62060e638987134f45d2a" style="width: 100.0%; height: 100.0%;">Mina: Sierra Gorda - Viento: 347°</div>`)[0];
+                popup_9cf0cd80e696c9433b49f42100624ef8.setContent(html_df77aa7cc3f62060e638987134f45d2a);
+            
+        
+
+        marker_5c5a596e59f00d192e4a205e0bc82c33.bindPopup(popup_9cf0cd80e696c9433b49f42100624ef8)
+        ;
+
+        
+    
+    
+                marker_5c5a596e59f00d192e4a205e0bc82c33.setIcon(icon_bf67ea58d29eca08ac7d38544ebd6686);
+            
+    
+            var circle_marker_61ff7a98c05fccbda26a84ba603b9aa5 = L.circleMarker(
+                [-21.5692, -68.5581],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_fc810409488aaa2e65f85db72f941962 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9f4dcf58fdc596f881a5a2a6d7dc9396 = $(`<div id="html_9f4dcf58fdc596f881a5a2a6d7dc9396" style="width: 100.0%; height: 100.0%;">Sierra Gorda PM2.5: 30</div>`)[0];
+                popup_fc810409488aaa2e65f85db72f941962.setContent(html_9f4dcf58fdc596f881a5a2a6d7dc9396);
+            
+        
+
+        circle_marker_61ff7a98c05fccbda26a84ba603b9aa5.bindPopup(popup_fc810409488aaa2e65f85db72f941962)
+        ;
+
+        
+    
+    
+            var circle_marker_83c9c714c3de9b5682b34a38375e052f = L.circleMarker(
+                [-23.65, -70.4],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_dda78ccde2b0781fc7d25bc68b167e2e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_008238b3cae77f3bdc6a6aa7a79e0322 = $(`<div id="html_008238b3cae77f3bdc6a6aa7a79e0322" style="width: 100.0%; height: 100.0%;">Antofagasta PM2.5: 25</div>`)[0];
+                popup_dda78ccde2b0781fc7d25bc68b167e2e.setContent(html_008238b3cae77f3bdc6a6aa7a79e0322);
+            
+        
+
+        circle_marker_83c9c714c3de9b5682b34a38375e052f.bindPopup(popup_dda78ccde2b0781fc7d25bc68b167e2e)
+        ;
+
+        
+    
+    
+            var circle_marker_e75dc50c984bb9359c5c42900c39e57b = L.circleMarker(
+                [-19.4667, -69.7833],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_37552fbda1bc6dfdb07afcb5af080263 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3e637afb4c73fd9a1530f67e1d61d441 = $(`<div id="html_3e637afb4c73fd9a1530f67e1d61d441" style="width: 100.0%; height: 100.0%;">Huatacondo PM2.5: 10</div>`)[0];
+                popup_37552fbda1bc6dfdb07afcb5af080263.setContent(html_3e637afb4c73fd9a1530f67e1d61d441);
+            
+        
+
+        circle_marker_e75dc50c984bb9359c5c42900c39e57b.bindPopup(popup_37552fbda1bc6dfdb07afcb5af080263)
+        ;
+
+        
+    
+    
+            var circle_marker_43bfc03e3a631f65b57d512425616f8a = L.circleMarker(
+                [-34.17, -70.74],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_9f14f80515359a276ae7e2f3b77f3eea = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_91e43778413c059df41c9d51ef8445d9 = $(`<div id="html_91e43778413c059df41c9d51ef8445d9" style="width: 100.0%; height: 100.0%;">Rancagua PM2.5: 45</div>`)[0];
+                popup_9f14f80515359a276ae7e2f3b77f3eea.setContent(html_91e43778413c059df41c9d51ef8445d9);
+            
+        
+
+        circle_marker_43bfc03e3a631f65b57d512425616f8a.bindPopup(popup_9f14f80515359a276ae7e2f3b77f3eea)
+        ;
+
+        
+    
+    
+            var circle_marker_b38b7acc9ccd079f7d84468e7200cfe4 = L.circleMarker(
+                [-22.46, -68.93],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_f15a97adc36f3fead4417aeade43d40a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dac75802b8a34826323f0abc9b77b9f8 = $(`<div id="html_dac75802b8a34826323f0abc9b77b9f8" style="width: 100.0%; height: 100.0%;">Calama PM2.5: 18</div>`)[0];
+                popup_f15a97adc36f3fead4417aeade43d40a.setContent(html_dac75802b8a34826323f0abc9b77b9f8);
+            
+        
+
+        circle_marker_b38b7acc9ccd079f7d84468e7200cfe4.bindPopup(popup_f15a97adc36f3fead4417aeade43d40a)
+        ;
+
+        
+    
+    
+            var circle_marker_e837dfa97538ce1f072eb84bf3bdad96 = L.circleMarker(
+                [-26.5917, -69.0489],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_487437ea9b39c92c7850e56abf501fbc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_83ca08351a4b6dc42148a5290d6008fa = $(`<div id="html_83ca08351a4b6dc42148a5290d6008fa" style="width: 100.0%; height: 100.0%;">El Salvador PM2.5: 30</div>`)[0];
+                popup_487437ea9b39c92c7850e56abf501fbc.setContent(html_83ca08351a4b6dc42148a5290d6008fa);
+            
+        
+
+        circle_marker_e837dfa97538ce1f072eb84bf3bdad96.bindPopup(popup_487437ea9b39c92c7850e56abf501fbc)
+        ;
+
+        
+    
+    
+            var circle_marker_b83c8c482ce29a7e14919257a36f3169 = L.circleMarker(
+                [-32.8333, -70.6],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_66b368111cfb2c72e7fb6cf0851411d9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a6662cdfbc26fdbeaeff7c9758294faa = $(`<div id="html_a6662cdfbc26fdbeaeff7c9758294faa" style="width: 100.0%; height: 100.0%;">Los Andes PM2.5: 20</div>`)[0];
+                popup_66b368111cfb2c72e7fb6cf0851411d9.setContent(html_a6662cdfbc26fdbeaeff7c9758294faa);
+            
+        
+
+        circle_marker_b83c8c482ce29a7e14919257a36f3169.bindPopup(popup_66b368111cfb2c72e7fb6cf0851411d9)
+        ;
+
+        
+    
+    
+            var circle_marker_619735e99757b09370eb8938a24ca62a = L.circleMarker(
+                [-29.9045, -71.2489],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_01dc9c384c50e466bbcfc387d18c2e23 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f72327d3b0c0d805f4ffa0b112ef7635 = $(`<div id="html_f72327d3b0c0d805f4ffa0b112ef7635" style="width: 100.0%; height: 100.0%;">La Serena PM2.5: 15</div>`)[0];
+                popup_01dc9c384c50e466bbcfc387d18c2e23.setContent(html_f72327d3b0c0d805f4ffa0b112ef7635);
+            
+        
+
+        circle_marker_619735e99757b09370eb8938a24ca62a.bindPopup(popup_01dc9c384c50e466bbcfc387d18c2e23)
+        ;
+
+        
+    
+    
+            var circle_marker_dee605f727b410eca6d1aeff81a7396c = L.circleMarker(
+                [-27.3668, -70.3322],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_cde795a333f5aaa1133b848b8f588d33 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_857cf016c2e78b96eca893aa7c7a9982 = $(`<div id="html_857cf016c2e78b96eca893aa7c7a9982" style="width: 100.0%; height: 100.0%;">Copiapó PM2.5: 12</div>`)[0];
+                popup_cde795a333f5aaa1133b848b8f588d33.setContent(html_857cf016c2e78b96eca893aa7c7a9982);
+            
+        
+
+        circle_marker_dee605f727b410eca6d1aeff81a7396c.bindPopup(popup_cde795a333f5aaa1133b848b8f588d33)
+        ;
+
+        
+    
+    
+            var circle_marker_82603e503269a524e6caf0bf11b0d4e1 = L.circleMarker(
+                [-28.572, -70.751],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_2c2df63cda70851f8cd9b45a0e262cef = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6cf55d25bb8543aafe0e5c53d5e09e70 = $(`<div id="html_6cf55d25bb8543aafe0e5c53d5e09e70" style="width: 100.0%; height: 100.0%;">Vallenar PM2.5: 28</div>`)[0];
+                popup_2c2df63cda70851f8cd9b45a0e262cef.setContent(html_6cf55d25bb8543aafe0e5c53d5e09e70);
+            
+        
+
+        circle_marker_82603e503269a524e6caf0bf11b0d4e1.bindPopup(popup_2c2df63cda70851f8cd9b45a0e262cef)
+        ;
+
+        
+    
+    
+            var circle_marker_666b45897d51155ad79d4f5bf9792831 = L.circleMarker(
+                [-31.7867, -70.96],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_8231b76179600c81e3fbd2627ff7b9e5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a4f8633f250806d363b252184d5994df = $(`<div id="html_a4f8633f250806d363b252184d5994df" style="width: 100.0%; height: 100.0%;">Salamanca PM2.5: 22</div>`)[0];
+                popup_8231b76179600c81e3fbd2627ff7b9e5.setContent(html_a4f8633f250806d363b252184d5994df);
+            
+        
+
+        circle_marker_666b45897d51155ad79d4f5bf9792831.bindPopup(popup_8231b76179600c81e3fbd2627ff7b9e5)
+        ;
+
+        
+    
+    
+            var circle_marker_5ba9906de23fc62f5ebd81afa6c62f2c = L.circleMarker(
+                [-21.57, -68.56],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_419686f00df0d85c38c620f474e9a8fe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_efa8d2c689d3ae238a67d0db2f479b08 = $(`<div id="html_efa8d2c689d3ae238a67d0db2f479b08" style="width: 100.0%; height: 100.0%;">Sierra Gorda PM2.5: 30</div>`)[0];
+                popup_419686f00df0d85c38c620f474e9a8fe.setContent(html_efa8d2c689d3ae238a67d0db2f479b08);
+            
+        
+
+        circle_marker_5ba9906de23fc62f5ebd81afa6c62f2c.bindPopup(popup_419686f00df0d85c38c620f474e9a8fe)
+        ;
+
+        
+    
+    
+            var circle_marker_f47e97b89b74dfedded1953508ae5591 = L.circleMarker(
+                [-23.1167, -70.45],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_74fa96c133904272f5d169a57c791408 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7eb9e64aa6162bbb850ba283182ab09f = $(`<div id="html_7eb9e64aa6162bbb850ba283182ab09f" style="width: 100.0%; height: 100.0%;">Mejillones PM2.5: 18</div>`)[0];
+                popup_74fa96c133904272f5d169a57c791408.setContent(html_7eb9e64aa6162bbb850ba283182ab09f);
+            
+        
+
+        circle_marker_f47e97b89b74dfedded1953508ae5591.bindPopup(popup_74fa96c133904272f5d169a57c791408)
+        ;
+
+        
+    
+    
+            var circle_marker_d6385c14e4b6b19e3d97aab14339ce72 = L.circleMarker(
+                [-20.2306, -70.139],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_6a3bc8d217f91bcbfba91c69b8e61002 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cf53553b337697241ef9245b539529b7 = $(`<div id="html_cf53553b337697241ef9245b539529b7" style="width: 100.0%; height: 100.0%;">Iquique PM2.5: 12</div>`)[0];
+                popup_6a3bc8d217f91bcbfba91c69b8e61002.setContent(html_cf53553b337697241ef9245b539529b7);
+            
+        
+
+        circle_marker_d6385c14e4b6b19e3d97aab14339ce72.bindPopup(popup_6a3bc8d217f91bcbfba91c69b8e61002)
+        ;
+
+        
+    
+    
+            var circle_marker_8c84379a234aeefe9401be7b593e95cf = L.circleMarker(
+                [-30.645, -71.287],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_263a21a43db34ea77c25bc44ddfb9999 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_69d10bf4889a993e2570f87a23aa40de = $(`<div id="html_69d10bf4889a993e2570f87a23aa40de" style="width: 100.0%; height: 100.0%;">Andacollo PM2.5: 15</div>`)[0];
+                popup_263a21a43db34ea77c25bc44ddfb9999.setContent(html_69d10bf4889a993e2570f87a23aa40de);
+            
+        
+
+        circle_marker_8c84379a234aeefe9401be7b593e95cf.bindPopup(popup_263a21a43db34ea77c25bc44ddfb9999)
+        ;
+
+        
+    
+    
+            var circle_marker_8c79838eb2698608ca388011704052a3 = L.circleMarker(
+                [-27.3662, -70.0204],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_062811050ba3c405d0260fa5be4093aa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_942084da218c2f217e6cad506370085d = $(`<div id="html_942084da218c2f217e6cad506370085d" style="width: 100.0%; height: 100.0%;">Tierra Amarilla PM2.5: 25</div>`)[0];
+                popup_062811050ba3c405d0260fa5be4093aa.setContent(html_942084da218c2f217e6cad506370085d);
+            
+        
+
+        circle_marker_8c79838eb2698608ca388011704052a3.bindPopup(popup_062811050ba3c405d0260fa5be4093aa)
+        ;
+
+        
+    
+    
+            var circle_marker_c9519c64bd610c6c9709fe06a0474316 = L.circleMarker(
+                [-26.0758, -70.6149],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.4, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_01156cfe014a642905179add4938c02f);
+        
+    
+        var popup_b9ec1ee4d1fb477c4ad847332981ea69 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7c8a66eddff7fa2953db206fe2abf3e3 = $(`<div id="html_7c8a66eddff7fa2953db206fe2abf3e3" style="width: 100.0%; height: 100.0%;">Chañaral PM2.5: 20</div>`)[0];
+                popup_b9ec1ee4d1fb477c4ad847332981ea69.setContent(html_7c8a66eddff7fa2953db206fe2abf3e3);
+            
+        
+
+        circle_marker_c9519c64bd610c6c9709fe06a0474316.bindPopup(popup_b9ec1ee4d1fb477c4ad847332981ea69)
+        ;
+
+        
+    
+    
+            var PanelControl = L.Control.extend({
+                onAdd: function(map) {
+                    var div = L.DomUtil.create('div', 'info legend');
+                    div.style.background = 'white';
+                    div.style.padding = '10px';
+                    div.style.border = '2px solid grey';
+                    div.style.borderRadius = '5px';
+                    div.style.maxHeight = '320px';
+                    div.style.overflowY = 'auto';
+                    div.style.fontFamily = 'Arial, sans-serif';
+                    div.style.fontSize = '14px';
+                    div.style.boxShadow = '3px 3px 5px rgba(0,0,0,0.4)';
+                    div.style.width = '220px';
+
+                    var html = '<h4>Ciudades afectadas por minas:</h4><ul>';
+                    
+                        
+                            var lat = -22.46;
+                            var lon = -68.93;
+                            html += '<li><a href="#" onclick="zoomToCity(' + lat + ',' + lon + ');return false;">Calama</a></li>';
+                        
+                            var lat = -20.2306;
+                            var lon = -70.139;
+                            html += '<li><a href="#" onclick="zoomToCity(' + lat + ',' + lon + ');return false;">Iquique</a></li>';
+                        
+                            var lat = -29.9045;
+                            var lon = -71.2489;
+                            html += '<li><a href="#" onclick="zoomToCity(' + lat + ',' + lon + ');return false;">La Serena</a></li>';
+                        
+                    
+                    html += '</ul>';
+                    div.innerHTML = html;
+
+                    L.DomEvent.disableClickPropagation(div);
+                    L.DomEvent.disableScrollPropagation(div);
+                    return div;
+                }
+            });
+            var panelControl = new PanelControl({position: 'topright'});
+            panelControl.addTo(map_01156cfe014a642905179add4938c02f);
+
+            function zoomToCity(lat, lon) {
+                map_01156cfe014a642905179add4938c02f.setView([lat, lon], 13);
+            }
+        
+</script>
+</html>
